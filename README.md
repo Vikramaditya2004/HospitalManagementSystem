@@ -78,7 +78,7 @@ HospitalManagementSystem/
 ├── Doctor.java
 ├── Patient.java
 ├── HospitalManagementSystem.java
-└── README.md
+└── Structure Diagram
 ```
 
 ### `Doctor.java`
